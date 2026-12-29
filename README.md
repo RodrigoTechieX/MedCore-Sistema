@@ -53,7 +53,7 @@ git clone https://github.com/RodrigoTechieX/MedCore-Sistema.git
 #### 2️⃣ Entrar na pasta correta (respeitando o hífen )
 
 ```bash
-cd MedCoreSistema
+cd MedCore-Sistema
 ```
 
 #### 3️⃣ Lembre que o Docker desktop deve estar aberto antes de executar o comando do passo 4 !
